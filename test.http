@@ -1,0 +1,10 @@
+POST http://localhost:5000/api/registrations/6b156f5de99195f332900ed2/check-in
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YjE1Mjk2MWMwZjQzYWE1MDllMzBhOWEiLCJyb2xlIjoic3R1ZGVudCIsImlhdCI6MTc5NjU2NzMwNSwiZXhwIjoxNzk3MTcyMTA1fQ.wyiuwSYqiYectyJ58vs-XgkERIAKydPgVKkIM1ZDWMA
+
+{
+  "latitude": 12.293561,
+  "longitude": 76.650891,
+  "accuracy": 10
+}
+
